@@ -4,8 +4,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/fuzicheng/bidcore/internal/pool"
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/internal/pool"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 // groupOutcome is the internal result of a single group's auction phase.

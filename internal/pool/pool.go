@@ -4,7 +4,7 @@ package pool
 import (
 	"sync"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 var bidSlicePool = sync.Pool{

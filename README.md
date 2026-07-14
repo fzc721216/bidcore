@@ -21,7 +21,7 @@ All prices are `int64` **micros** (1 USD = 1,000,000) to avoid floating-point pr
 ## Install
 
 ```
-go get github.com/fuzicheng/bidcore
+go get github.com/fzc721216/bidcore
 ```
 
 ## Quick start
@@ -32,10 +32,10 @@ package main
 import (
     "fmt"
 
-    "github.com/fuzicheng/bidcore/pkg/auction"
-    "github.com/fuzicheng/bidcore/pkg/floor"
-    "github.com/fuzicheng/bidcore/pkg/strategy"
-    "github.com/fuzicheng/bidcore/pkg/types"
+    "github.com/fzc721216/bidcore/pkg/auction"
+    "github.com/fzc721216/bidcore/pkg/floor"
+    "github.com/fzc721216/bidcore/pkg/strategy"
+    "github.com/fzc721216/bidcore/pkg/types"
 )
 
 func main() {

@@ -1,6 +1,6 @@
 package auction
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // selectWinner walks the priority chain high-to-low and returns the first level
 // that produced a winner. Within a level, ties break by highest clearing price.

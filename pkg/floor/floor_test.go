@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 func TestStatic(t *testing.T) {

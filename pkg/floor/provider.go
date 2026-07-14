@@ -2,7 +2,7 @@
 // implementations (static, dynamic).
 package floor
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // Provider computes the effective floor for an auction request.
 // Implementations should be fast (<100µs) since they run in the hot path.

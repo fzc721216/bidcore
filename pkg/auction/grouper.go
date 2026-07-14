@@ -1,6 +1,6 @@
 package auction
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // group is a set of bids competing under the same trading agreement.
 type group struct {

@@ -1,10 +1,10 @@
 package auction
 
 import (
-	"github.com/fuzicheng/bidcore/pkg/floor"
-	"github.com/fuzicheng/bidcore/pkg/hooks"
-	"github.com/fuzicheng/bidcore/pkg/strategy"
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/floor"
+	"github.com/fzc721216/bidcore/pkg/hooks"
+	"github.com/fzc721216/bidcore/pkg/strategy"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 // Option configures an Engine at construction time.

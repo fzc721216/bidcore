@@ -3,7 +3,7 @@ package openrtb
 import (
 	"testing"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 func TestToMicros(t *testing.T) {

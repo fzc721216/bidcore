@@ -1,6 +1,6 @@
 package deal
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // DefaultChain is the standard deal-type priority order, highest first.
 var DefaultChain = []types.DealType{

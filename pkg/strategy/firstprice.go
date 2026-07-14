@@ -1,6 +1,6 @@
 package strategy
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // FirstPrice clears at the winner's own bid. The highest bidder wins and pays
 // what they bid (raised to the floor when their bid is below it — such bids

@@ -2,7 +2,7 @@
 // built-in first-price and second-price implementations.
 package strategy
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // Strategy defines an auction algorithm. Implementations must be safe for
 // concurrent use.

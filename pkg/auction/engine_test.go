@@ -4,9 +4,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/fuzicheng/bidcore/pkg/floor"
-	"github.com/fuzicheng/bidcore/pkg/strategy"
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/floor"
+	"github.com/fzc721216/bidcore/pkg/strategy"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 func TestEngine_BasicSecondPrice(t *testing.T) {

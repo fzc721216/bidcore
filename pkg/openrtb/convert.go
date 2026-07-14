@@ -3,7 +3,7 @@ package openrtb
 import (
 	"math"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 const microMultiplier = 1_000_000

@@ -1,6 +1,6 @@
 package floor
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // DynamicFunc is the signature for a user-supplied dynamic floor callback.
 type DynamicFunc func(ctx types.AuctionContext, deal *types.Deal) (int64, error)

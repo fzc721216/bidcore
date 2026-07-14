@@ -4,7 +4,7 @@ package hooks
 import (
 	"time"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 // Observer is notified of auction lifecycle events.

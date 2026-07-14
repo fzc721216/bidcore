@@ -1,6 +1,6 @@
 package floor
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // Static always returns the same floor regardless of context.
 type Static struct {

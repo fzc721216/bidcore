@@ -1,9 +1,9 @@
 package auction
 
 import (
-	"github.com/fuzicheng/bidcore/internal/pool"
-	"github.com/fuzicheng/bidcore/pkg/deal"
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/internal/pool"
+	"github.com/fzc721216/bidcore/pkg/deal"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 // AdmitFunc is a pluggable admission filter. It returns admit=true to keep the

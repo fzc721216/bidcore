@@ -3,7 +3,7 @@ package deal
 import (
 	"testing"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 func TestEligible(t *testing.T) {

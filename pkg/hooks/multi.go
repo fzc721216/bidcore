@@ -3,7 +3,7 @@ package hooks
 import (
 	"time"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 // Multi fans out each event to every wrapped observer, in order.

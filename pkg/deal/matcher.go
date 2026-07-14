@@ -3,7 +3,7 @@ package deal
 import (
 	"slices"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 // Eligible reports whether a bid is allowed to transact on the given deal.

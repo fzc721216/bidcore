@@ -1,4 +1,4 @@
-module github.com/fuzicheng/bidcore
+module github.com/fzc721216/bidcore
 
 go 1.26
 

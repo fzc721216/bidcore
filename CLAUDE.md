@@ -5,7 +5,7 @@ Project conventions for Claude Code.
 ## Language & Module
 
 - Go 1.26+
-- Module: `github.com/fuzicheng/bidcore`
+- Module: `github.com/fzc721216/bidcore`
 - All prices are `int64` in micros (1 USD = 1,000,000)
 
 ## Structure

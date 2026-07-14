@@ -3,7 +3,7 @@ package strategy
 import (
 	"testing"
 
-	"github.com/fuzicheng/bidcore/pkg/types"
+	"github.com/fzc721216/bidcore/pkg/types"
 )
 
 func bids(prices ...int64) []types.Bid {

@@ -1,6 +1,6 @@
 package strategy
 
-import "github.com/fuzicheng/bidcore/pkg/types"
+import "github.com/fzc721216/bidcore/pkg/types"
 
 // SecondPrice implements a Vickrey (second-price) auction. The highest bidder
 // wins and pays max(second highest bid + MinIncrement, floor). The clearing
